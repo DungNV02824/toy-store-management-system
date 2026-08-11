@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\SanPhamBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BusinessLogicLayer\\SanPhamBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\LoaiSanPhamBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BusinessLogicLayer\\LoaiSanPhamBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\NCCBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BusinessLogicLayer\\NCCBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\NhanVienBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BusinessLogicLayer\\NhanVienBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\LoaiNhanVienBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BusinessLogicLayer\\LoaiNhanVienBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SanPhamBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\SanPhamBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\SanPhamBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\SanPhamBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\SanPhamBL.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T03:35:36.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoaiSanPhamBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\LoaiSanPhamBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\LoaiSanPhamBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\LoaiSanPhamBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\LoaiSanPhamBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T03:35:35.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NCCBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\NCCBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\NCCBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\NCCBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\NCCBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T03:35:34.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NhanVienBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\NhanVienBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\NhanVienBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\NhanVienBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\NhanVienBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T03:35:33.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoaiNhanVienBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\LoaiNhanVienBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\LoaiNhanVienBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\LoaiNhanVienBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\LoaiNhanVienBL.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T03:34:11.031Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

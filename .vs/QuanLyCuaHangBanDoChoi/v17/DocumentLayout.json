@@ -1,0 +1,733 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|c:\\profeect\\toystorepos\\toystorepos\\toystorepos\\toystore-master\\quanlycuahangbandochoi\\usercontrols\\ucthietlap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\usercontrols\\ucthietlap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\usercontrols\\ucsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\usercontrols\\ucsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\usercontrols\\ucquanlysanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\usercontrols\\ucquanlysanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\usercontrols\\ucprogressbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\usercontrols\\ucprogressbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\usercontrols\\ucnhapsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\usercontrols\\ucnhapsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\usercontrols\\ucnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\usercontrols\\ucnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\usercontrols\\uckhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\usercontrols\\uckhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\usercontrols\\ucbansanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\usercontrols\\ucbansanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\forms\\frmthongbao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\forms\\frmthongbao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\forms\\frmthemloaisp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\forms\\frmthemloaisp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\forms\\frminhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\forms\\frminhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\forms\\frmchonncc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\forms\\frmchonncc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\forms\\frmchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\forms\\frmchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\businesslogiclayer\\ctpnbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\ctpnbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\businesslogiclayer\\cthdbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\cthdbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\businesslogiclayer\\hoadonbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\hoadonbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\businesslogiclayer\\loainhanvienbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\loainhanvienbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\businesslogiclayer\\loaisanphambl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\loaisanphambl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\businesslogiclayer\\nccbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\nccbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\businesslogiclayer\\phieunhapbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\phieunhapbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\businesslogiclayer\\sanphambl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\sanphambl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\businesslogiclayer\\taikhoanbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\taikhoanbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\businesslogiclayer\\trangchubl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4700EF0-3F43-488A-A3BD-5FA7ECDBF168}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\trangchubl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2716CA4-92D3-44B4-9C26-7C8DDF6B8F6A}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dataaccesslayer\\sanphamdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2716CA4-92D3-44B4-9C26-7C8DDF6B8F6A}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\sanphamdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2716CA4-92D3-44B4-9C26-7C8DDF6B8F6A}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dataaccesslayer\\taikhoandl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2716CA4-92D3-44B4-9C26-7C8DDF6B8F6A}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\taikhoandl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2716CA4-92D3-44B4-9C26-7C8DDF6B8F6A}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dataaccesslayer\\trangchudl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2716CA4-92D3-44B4-9C26-7C8DDF6B8F6A}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\trangchudl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dto\\cthddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|solutionrelative:dto\\cthddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dto\\ctpndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|solutionrelative:dto\\ctpndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dto\\hoadondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|solutionrelative:dto\\hoadondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dto\\khachhangdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|solutionrelative:dto\\khachhangdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dto\\loaisanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|solutionrelative:dto\\loaisanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dto\\nhacungcapdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|solutionrelative:dto\\nhacungcapdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dto\\nhanviendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|solutionrelative:dto\\nhanviendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dto\\nhasanxuatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|solutionrelative:dto\\nhasanxuatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dto\\phieunhapdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|solutionrelative:dto\\phieunhapdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dto\\sanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{391C5C0A-B7D5-4E67-A22B-3AF63A65644C}|DTO\\DTO.csproj|solutionrelative:dto\\sanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\forms\\frmthemncc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\forms\\frmthemncc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\forms\\frmpopupnotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\forms\\frmpopupnotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\forms\\frmncc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\forms\\frmncc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\forms\\frmloaisanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\forms\\frmloaisanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\forms\\frmloadimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\forms\\frmloadimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\forms\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\forms\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\quanlycuahangbandochoi\\report\\dataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{4840C615-D4A6-4AD1-B0B5-2DD5770ACF92}|QuanLyCuaHangBanDoChoi\\PresentationLayer.csproj|solutionrelative:quanlycuahangbandochoi\\report\\dataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2716CA4-92D3-44B4-9C26-7C8DDF6B8F6A}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\dataaccesslayer\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2716CA4-92D3-44B4-9C26-7C8DDF6B8F6A}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ucThietLap.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucThietLap.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\UserControls\\ucThietLap.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucThietLap.cs [Design]*",
+              "RelativeToolTip": "QuanLyCuaHangBanDoChoi\\UserControls\\ucThietLap.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:51:16.439Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ucSanPham.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucSanPham.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\UserControls\\ucSanPham.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucSanPham.cs [Design]",
+              "RelativeToolTip": "QuanLyCuaHangBanDoChoi\\UserControls\\ucSanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:51:15.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ucQuanLySanPham.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucQuanLySanPham.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\UserControls\\ucQuanLySanPham.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucQuanLySanPham.cs [Design]",
+              "RelativeToolTip": "QuanLyCuaHangBanDoChoi\\UserControls\\ucQuanLySanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:51:15.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ucProgressbar.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucProgressbar.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\UserControls\\ucProgressbar.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucProgressbar.cs [Design]",
+              "RelativeToolTip": "QuanLyCuaHangBanDoChoi\\UserControls\\ucProgressbar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:51:13.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ucNhapSanPham.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucNhapSanPham.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\UserControls\\ucNhapSanPham.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucNhapSanPham.cs [Design]",
+              "RelativeToolTip": "QuanLyCuaHangBanDoChoi\\UserControls\\ucNhapSanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:51:13.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ucNhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucNhanVien.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\UserControls\\ucNhanVien.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucNhanVien.cs [Design]",
+              "RelativeToolTip": "QuanLyCuaHangBanDoChoi\\UserControls\\ucNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:51:12.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ucKhachHang.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucKhachHang.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\UserControls\\ucKhachHang.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucKhachHang.cs [Design]",
+              "RelativeToolTip": "QuanLyCuaHangBanDoChoi\\UserControls\\ucKhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:51:11.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ucBanSanPham.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucBanSanPham.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\UserControls\\ucBanSanPham.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\UserControls\\ucBanSanPham.cs [Design]",
+              "RelativeToolTip": "QuanLyCuaHangBanDoChoi\\UserControls\\ucBanSanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:51:09.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmChonNCC.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmChonNCC.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\Forms\\frmChonNCC.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmChonNCC.cs [Design]",
+              "RelativeToolTip": "QuanLyCuaHangBanDoChoi\\Forms\\frmChonNCC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:47:47.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmInHoaDon.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmInHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\Forms\\frmInHoaDon.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmInHoaDon.cs [Design]",
+              "RelativeToolTip": "QuanLyCuaHangBanDoChoi\\Forms\\frmInHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:47:50.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmThongBao.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmThongBao.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\Forms\\frmThongBao.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmThongBao.cs [Design]",
+              "RelativeToolTip": "QuanLyCuaHangBanDoChoi\\Forms\\frmThongBao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:47:55.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmChinh.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmChinh.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\Forms\\frmChinh.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmChinh.cs [Design]",
+              "RelativeToolTip": "QuanLyCuaHangBanDoChoi\\Forms\\frmChinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:47:45.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmThemLoaiSP.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmThemLoaiSP.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\Forms\\frmThemLoaiSP.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmThemLoaiSP.cs [Design]",
+              "RelativeToolTip": "QuanLyCuaHangBanDoChoi\\Forms\\frmThemLoaiSP.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:47:53.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CTPNBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\CTPNBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\CTPNBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\CTPNBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\CTPNBL.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T15:50:30.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CTHDBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\CTHDBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\CTHDBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\CTHDBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\CTHDBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:39.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PhieuNhapBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\PhieuNhapBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\PhieuNhapBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\PhieuNhapBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\PhieuNhapBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:32.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "NCCBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\NCCBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\NCCBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\NCCBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\NCCBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:33.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoaiSanPhamBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\LoaiSanPhamBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\LoaiSanPhamBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\LoaiSanPhamBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\LoaiSanPhamBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:35.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoaiNhanVienBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\LoaiNhanVienBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\LoaiNhanVienBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\LoaiNhanVienBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\LoaiNhanVienBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:37.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HoaDonBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\HoaDonBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\HoaDonBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\HoaDonBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\HoaDonBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:38.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SanPhamBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\SanPhamBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\SanPhamBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\SanPhamBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\SanPhamBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:31.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TaiKhoanBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\TaiKhoanBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\TaiKhoanBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\TaiKhoanBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\TaiKhoanBL.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:23.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TrangChuBL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\TrangChuBL.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\TrangChuBL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\BusinessLogicLayer\\TrangChuBL.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\TrangChuBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:22.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SanPhamDL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DataAccessLayer\\SanPhamDL.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\SanPhamDL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DataAccessLayer\\SanPhamDL.cs",
+              "RelativeToolTip": "DataAccessLayer\\SanPhamDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:19.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TaiKhoanDL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DataAccessLayer\\TaiKhoanDL.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\TaiKhoanDL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DataAccessLayer\\TaiKhoanDL.cs",
+              "RelativeToolTip": "DataAccessLayer\\TaiKhoanDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:17.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TrangChuDL.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DataAccessLayer\\TrangChuDL.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\TrangChuDL.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DataAccessLayer\\TrangChuDL.cs",
+              "RelativeToolTip": "DataAccessLayer\\TrangChuDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:16.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CTHDDTO.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\CTHDDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\CTHDDTO.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\CTHDDTO.cs",
+              "RelativeToolTip": "DTO\\CTHDDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:14.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CTPNDTO.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\CTPNDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\CTPNDTO.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\CTPNDTO.cs",
+              "RelativeToolTip": "DTO\\CTPNDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:12.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HoaDonDTO.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\HoaDonDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\HoaDonDTO.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\HoaDonDTO.cs",
+              "RelativeToolTip": "DTO\\HoaDonDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:10.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "KhachHangDTO.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\KhachHangDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\KhachHangDTO.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\KhachHangDTO.cs",
+              "RelativeToolTip": "DTO\\KhachHangDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:09.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LoaiSanPhamDTO.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\LoaiSanPhamDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\LoaiSanPhamDTO.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\LoaiSanPhamDTO.cs",
+              "RelativeToolTip": "DTO\\LoaiSanPhamDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:08.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "NhaCungCapDTO.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\NhaCungCapDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\NhaCungCapDTO.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\NhaCungCapDTO.cs",
+              "RelativeToolTip": "DTO\\NhaCungCapDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:04.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "NhanVienDTO.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\NhanVienDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\NhanVienDTO.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\NhanVienDTO.cs",
+              "RelativeToolTip": "DTO\\NhanVienDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:03.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "NhaSanXuatDTO.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\NhaSanXuatDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\NhaSanXuatDTO.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\NhaSanXuatDTO.cs",
+              "RelativeToolTip": "DTO\\NhaSanXuatDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:01.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PhieuNhapDTO.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\PhieuNhapDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\PhieuNhapDTO.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\PhieuNhapDTO.cs",
+              "RelativeToolTip": "DTO\\PhieuNhapDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:48:00.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SanPhamDTO.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\SanPhamDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\SanPhamDTO.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DTO\\SanPhamDTO.cs",
+              "RelativeToolTip": "DTO\\SanPhamDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:47:58.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "frmThemNCC.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmThemNCC.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\Forms\\frmThemNCC.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmThemNCC.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmThemNCC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:47:54.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "frmPopupNotification.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmPopupNotification.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\Forms\\frmPopupNotification.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmPopupNotification.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmPopupNotification.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:47:52.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "frmNCC.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmNCC.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\Forms\\frmNCC.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmNCC.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmNCC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:47:52.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "frmLoaiSanPham.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmLoaiSanPham.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\Forms\\frmLoaiSanPham.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmLoaiSanPham.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmLoaiSanPham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:47:51.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "frmLoadImage.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmLoadImage.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\Forms\\frmLoadImage.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmLoadImage.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmLoadImage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:47:49.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "frmDangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\Forms\\frmDangNhap.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmDangNhap.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Forms\\frmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:47:48.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DataSet1.xsd",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Report\\DataSet1.xsd",
+              "RelativeDocumentMoniker": "QuanLyCuaHangBanDoChoi\\Report\\DataSet1.xsd",
+              "ToolTip": "C:\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Report\\DataSet1.xsd*",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Users\\ADMIN\\Downloads\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\QuanLyCuaHangBanDoChoi\\Report\\DataSet1.xsd*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2024-10-31T14:37:11.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DataAccessLayer\\DataProvider.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DataProvider.cs",
+              "ToolTip": "C:\\Profeect\\ToyStorePOS\\ToyStorePOS\\ToyStorePOS\\ToyStore-master\\DataAccessLayer\\DataProvider.cs",
+              "RelativeToolTip": "DataAccessLayer\\DataProvider.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowDAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T14:36:45.454Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
